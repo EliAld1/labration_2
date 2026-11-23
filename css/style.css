@@ -18,7 +18,7 @@ h2,
 h3 {
   font-family: "DM Sans", sans-serif;
   letter-spacing: 0.05em;
-  margin: 1rem auto;
+  margin: 1rem 0;
 }
 
 p,
@@ -75,7 +75,7 @@ main {
 .intro-text {
   margin-bottom: 1rem;
 }
-.intro-text img {
+.intro img {
   width: 100%;
   max-width: 400px;
   border-radius: 10px;
@@ -87,6 +87,7 @@ main {
   display: flex;
   flex-direction: column;
 }
+
 .card {
   background-color: #fff;
   border-radius: 10px;
@@ -95,10 +96,13 @@ main {
   margin-bottom: 2rem;
 }
 
-/*Flexbox för innehållssektioner*/
+/*Innehållssektioner*/
 .content {
   display: flex;
   flex-direction: column;
+}
+.content-text {
+  margin-bottom: 1rem;
 }
 .content img {
   width: 100%;
@@ -148,3 +152,63 @@ main {
   padding: 1.5rem;
   text-align: center;
 }
+
+/*Media query, surfplatta*/
+@media (min-width: 768px) {
+  main {
+    padding: 2rem;
+    margin: 0 auto;
+  }
+
+  /*Introsektionen*/
+  .intro {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .intro-text {
+    flex: 1.35;
+  }
+  .intro img {
+    flex: 1;
+    max-width: 360px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .content img {
+    max-width: 360px;
+    margin-bottom: 1rem;
+  }
+  .content-3 img {
+    max-width: 360px;
+    margin-bottom: 1rem;
+  }
+  }
+
+  /*Media query, större skärm*/
+  @media (min-width: 1024px) {
+  main {
+    padding: 2rem;
+    margin: 0 auto;
+  }
+  .content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+.content-text {
+    flex: 1;
+  }
+  .content img {
+    flex: 1;
+    max-width: 450px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .footer {
+    display: flex;
+    justify-content: center;
+}
+ }
